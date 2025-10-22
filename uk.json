@@ -1,0 +1,10 @@
+[
+    {
+        "identifier": "hello-world",
+        "source_string": "hello",
+        "translation": "привіт",
+        "context": null,
+        "labels": "unassigned",
+        "max_length": null
+    }
+]
