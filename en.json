@@ -1,0 +1,98 @@
+[
+    {
+        "identifier": "hello-world",
+        "source_string": "hello",
+        "translation": "hello",
+        "context": null,
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "Ternopil-city",
+        "source_string": "Ternopil",
+        "translation": "Ternopil",
+        "context": null,
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "Key2",
+        "source_string": "source string 2",
+        "translation": "source string 2",
+        "context": " -> Key2",
+        "labels": "Example.json",
+        "max_length": null
+    },
+    {
+        "identifier": "Key3",
+        "source_string": "source string 3",
+        "translation": "source string 3",
+        "context": " -> Key3",
+        "labels": "Example.json",
+        "max_length": null
+    },
+    {
+        "identifier": "key",
+        "source_string": "123-456-222",
+        "translation": "123-456-222",
+        "context": " -> key",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "translator.lastname",
+        "source_string": "Williams",
+        "translation": "Williams",
+        "context": "translator -> lastname",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "translator.firstname",
+        "source_string": "Ian",
+        "translation": "Ian",
+        "context": "translator -> firstname",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "proofreader.lastname",
+        "source_string": "Ross",
+        "translation": "Ross",
+        "context": "proofreader -> lastname",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "proofreader.firstname",
+        "source_string": "Mike",
+        "translation": "Mike",
+        "context": "proofreader -> firstname",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "project",
+        "source_string": "The localization content for Umbrella",
+        "translation": "The localization content for Umbrella",
+        "context": " -> project",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "apptype.0",
+        "source_string": "Website",
+        "translation": "Website",
+        "context": "apptype -> 0",
+        "labels": "master.json",
+        "max_length": null
+    },
+    {
+        "identifier": "apptype.1",
+        "source_string": "Technology",
+        "translation": "Technology",
+        "context": "apptype -> 1",
+        "labels": "master.json",
+        "max_length": null
+    }
+]
